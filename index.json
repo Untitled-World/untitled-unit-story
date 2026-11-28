@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-unit-story",
+  "kind": "unit_story",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T10:24:35.719494+00:00",
+  "bundleCount": 20,
+  "fileCount": 50,
+  "totalBytes": 143768483,
+  "files": [
+    {
+      "path": "main_idol/bgm/BGM_STORY_MOREMORE.wav",
+      "bundleName": "unit_story/main_idol/bgm",
+      "sha256": "22defa1c916e756d5cc6914083f1fe2c3c9fa7c7ab3741014fb64b420f50d35f",
+      "size": 12509148,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "main_idol/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_idol/screen_image",
+      "sha256": "d84835d0bccda03ec16658c38a374ff54fa2d7790905e47ebdf31ab2ced8cbb4",
+      "size": 92502,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_idol/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_idol/screen_image",
+      "sha256": "cbd9c62d84a74220c06834d490264e14907ccfdaa8da7e80ecd570814386a154",
+      "size": 58897,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "main_idol/screen_image/logo_unit_story-2.png",
+      "bundleName": "unit_story/main_idol/screen_image",
+      "sha256": "349a178619946835777a010efd5dc4293386cf319a52a39cea155c18e5d95261",
+      "size": 57668,
+      "width": 538,
+      "height": 269
+    },
+    {
+      "path": "main_idol/screen_image/banner_unit_story-2.png",
+      "bundleName": "unit_story/main_idol/screen_image",
+      "sha256": "fbf676984754c8fc4efeb16056c66c4bad9fe9fb76b06c637763e0846750ef3b",
+      "size": 92521,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_idol_piapro/bgm/BGM_STORY_MOREMORE_VIRTUAL.wav",
+      "bundleName": "unit_story/main_idol_piapro/bgm",
+      "sha256": "0b238d4625c3813f76520d5fc23e71a5921f335c3a17419f3e8fc40fe10a5784",
+      "size": 9576988,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "main_idol_piapro/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_idol_piapro/screen_image",
+      "sha256": "ede86379724ed1f14a35398e95d3e27098ba7744212ebac832f21222805e034e",
+      "size": 58615,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "main_idol_piapro/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_idol_piapro/screen_image",
+      "sha256": "02726f42d7f5acbbb32792e46c950eccc5a690c0c6e9504d5b060b1d9c127676",
+      "size": 96538,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_idol_piapro/screen_image/banner_unit_story-2.png",
+      "bundleName": "unit_story/main_idol_piapro/screen_image",
+      "sha256": "e2cf8e46218222b31ef5a15f511a05d41726028901b85309d5838846d95e1b97",
+      "size": 96520,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_idol_piapro/screen_image/logo_unit_story-2.png",
+      "bundleName": "unit_story/main_idol_piapro/screen_image",
+      "sha256": "5fe0a4b04aecf85fbf26d1646efbefe80f9cc72ebe4664c446734521070ae3ae",
+      "size": 56304,
+      "width": 500,
+      "height": 271
+    },
+    {
+      "path": "main_lightsound/bgm/BGM_STORY_LEONEED.wav",
+      "bundleName": "unit_story/main_lightsound/bgm",
+      "sha256": "759f2f8fb87bd11652cb59e0c75f9ae25afdb209ba291f5ded202debc11f6bf3",
+      "size": 13369260,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "main_lightsound/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_lightsound/screen_image",
+      "sha256": "1c57823b8e00dc5540c33367c6fe6b309b4a34d333cbd6b9b8ea34a8d2d8036a",
+      "size": 85228,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_lightsound/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_lightsound/screen_image",
+      "sha256": "5ab50a58a0cec2403d96f4424a8dba3a18dbb3edf674e1a06ed3133b45257c5d",
+      "size": 59532,
+      "width": 517,
+      "height": 279
+    },
+    {
+      "path": "main_lightsound/screen_image/banner_unit_story-2.png",
+      "bundleName": "unit_story/main_lightsound/screen_image",
+      "sha256": "d5c4968cdf424fc9048c5829f0736ec79491121ecead00c3b327d2b0b8fb51d9",
+      "size": 85207,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_lightsound/screen_image/logo_unit_story-2.png",
+      "bundleName": "unit_story/main_lightsound/screen_image",
+      "sha256": "1bbacc514f102f9aa718c343caab9bb55d0c811d0e9b586c60ee8d8e2635371c",
+      "size": 60840,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "main_lightsound_piapro/bgm/BGM_STORY_LEONEED_VIRTUAL.wav",
+      "bundleName": "unit_story/main_lightsound_piapro/bgm",
+      "sha256": "933b51fdf2a8f88d48cf60284ca7bdceec80dce2277ee24fe4bc1a1aab8e68a2",
+      "size": 12096676,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "main_lightsound_piapro/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_lightsound_piapro/screen_image",
+      "sha256": "5ebc2e2a056c52e22ff54211e0e6c71d1af57e3de73f889d1a630af50fc02d2f",
+      "size": 58434,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "main_lightsound_piapro/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_lightsound_piapro/screen_image",
+      "sha256": "4b2f304a7e313208b441647ef248ee22bb0f7311fb2649b0193b1be405797b80",
+      "size": 94503,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_lightsound_piapro/screen_image/banner_unit_story-2.png",
+      "bundleName": "unit_story/main_lightsound_piapro/screen_image",
+      "sha256": "af52ab1430832e4ea2dd5d8ec386a148ac8f2b29a8425f1c883b16530616da4e",
+      "size": 94478,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_lightsound_piapro/screen_image/logo_unit_story-2.png",
+      "bundleName": "unit_story/main_lightsound_piapro/screen_image",
+      "sha256": "631758db275d42b5438bd3637843963af20bd4bc499b289b3b28d41ec474c184",
+      "size": 56113,
+      "width": 500,
+      "height": 271
+    },
+    {
+      "path": "main_schoolrefusal/bgm/BGM_STORY_NIGHTCODE.wav",
+      "bundleName": "unit_story/main_schoolrefusal/bgm",
+      "sha256": "692071f1c7429034cccf529ef9ae25ca461d4eae12221a0093901dadc2167e16",
+      "size": 10474880,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "main_schoolrefusal/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_schoolrefusal/screen_image",
+      "sha256": "c996b9f443f7007ccdb55326592e31ae94d6a966888eee4da5a2083e3e13ed67",
+      "size": 75379,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "main_schoolrefusal/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_schoolrefusal/screen_image",
+      "sha256": "218edbe81e4be2f480c4e6f8de22c72bdf1f56cc03f7b5374271ead56ccaf936",
+      "size": 81836,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_schoolrefusal/screen_image/logo_unit_story-2.png",
+      "bundleName": "unit_story/main_schoolrefusal/screen_image",
+      "sha256": "2f084f08fa70d483e56785f743f41b0f029e7e05db733077cd62984bd6352806",
+      "size": 74373,
+      "width": 590,
+      "height": 280
+    },
+    {
+      "path": "main_schoolrefusal/screen_image/banner_unit_story-2.png",
+      "bundleName": "unit_story/main_schoolrefusal/screen_image",
+      "sha256": "509f659d9a11ee4c79237c463fb4f795ed4a110460df7f15c233b84be4bcddc5",
+      "size": 81797,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_schoolrefusal_piapro/bgm/BGM_STORY_NIGHTCODE_VIRTUAL.wav",
+      "bundleName": "unit_story/main_schoolrefusal_piapro/bgm",
+      "sha256": "0c8ebfb33888e0c42959e62ab23f21cfa4ae5c2bf412b11d156cca2390643984",
+      "size": 33302484,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "main_schoolrefusal_piapro/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_schoolrefusal_piapro/screen_image",
+      "sha256": "71ba1bdd0a5bcc13ca0cf7b4ef2c5c3d2a10676835e9c3b81f3b4d6f661e695b",
+      "size": 80383,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_schoolrefusal_piapro/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_schoolrefusal_piapro/screen_image",
+      "sha256": "f6e5dcb01b664e354ce2f0b1be04ef847f34c02d3c57776a2461a4a3fe9de474",
+      "size": 59248,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "main_schoolrefusal_piapro/screen_image/banner_unit_story-2.png",
+      "bundleName": "unit_story/main_schoolrefusal_piapro/screen_image",
+      "sha256": "28c95cc62f2917dabebbdf701c59da328abf9953615096144e9ca38aa9046272",
+      "size": 80406,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_schoolrefusal_piapro/screen_image/logo_unit_story-2.png",
+      "bundleName": "unit_story/main_schoolrefusal_piapro/screen_image",
+      "sha256": "58fc9d3402bf0c54651dc32c92d6b9f7368238b0a4ff39171585407cf720cd5a",
+      "size": 56905,
+      "width": 500,
+      "height": 271
+    },
+    {
+      "path": "main_street/bgm/BGM_STORY_VIVIDBAD.wav",
+      "bundleName": "unit_story/main_street/bgm",
+      "sha256": "ce610b26b4d742b741c3fbca896f2552beb466adbf3d17bb378b2d208b4c6888",
+      "size": 13252772,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "main_street/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_street/screen_image",
+      "sha256": "01d977a989d3a22db5af3574a10a75b8a1916cd44da7b8414a22f8cdbddcdab6",
+      "size": 66056,
+      "width": 506,
+      "height": 285
+    },
+    {
+      "path": "main_street/screen_image/logo_unit_story-2.png",
+      "bundleName": "unit_story/main_street/screen_image",
+      "sha256": "bc8fda71271f734b89e5169ee51cf98b73057ceee20ec82e7d2ee882f1b4378a",
+      "size": 67331,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "main_street/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_street/screen_image",
+      "sha256": "5d4a895069f6a105a7879c3b20152379f5372381339d3839197a9909479c269b",
+      "size": 99100,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_street/screen_image/banner_unit_story-2.png",
+      "bundleName": "unit_story/main_street/screen_image",
+      "sha256": "27f6cfeaeda71b8dca9418891a086fbff3c3ea73c89514cdc5d67a02e8983841",
+      "size": 99119,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_street_piapro/bgm/BGM_STORY_VIVIDBAD_VIRTUAL.wav",
+      "bundleName": "unit_story/main_street_piapro/bgm",
+      "sha256": "2bb6aa6d43b1d39b5c53dd8dd7eb26d586c5bf75ba913affbcd8b6c407655b80",
+      "size": 11466044,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "main_street_piapro/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_street_piapro/screen_image",
+      "sha256": "045c5debc8a166325485c35830dad65017f4e0cdc0dfd648fab3249b7120fbea",
+      "size": 100356,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_street_piapro/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_street_piapro/screen_image",
+      "sha256": "5ec051d0e25cb58af0a3fa60f07d0a623fdcdac3400bb4cc86888212abab0c19",
+      "size": 56072,
+      "width": 500,
+      "height": 271
+    },
+    {
+      "path": "main_street_piapro/screen_image/banner_unit_story-2.png",
+      "bundleName": "unit_story/main_street_piapro/screen_image",
+      "sha256": "86b6e177c04cc2bca63271756d7e74a17133551b0e942d9997d6367345f71f2e",
+      "size": 100380,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_street_piapro/screen_image/logo_unit_story-2.png",
+      "bundleName": "unit_story/main_street_piapro/screen_image",
+      "sha256": "33d293f09504497d5c3b03c7887e8150648e9fc5d77a577bb5ee5358530eb3cb",
+      "size": 58411,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "main_themepark/bgm/BGM_STORY_WONDERLANDS.wav",
+      "bundleName": "unit_story/main_themepark/bgm",
+      "sha256": "d7bf60ffbc3d77ddf809a3b0c94f7aa978960b02bb03af8770d2cc7042315300",
+      "size": 13808208,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "main_themepark/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_themepark/screen_image",
+      "sha256": "1d949693561cf903d2046841ec7cacc742bc42eef7f82d90ebb46fc5ef9195fc",
+      "size": 98872,
+      "width": 600,
+      "height": 300
+    },
+    {
+      "path": "main_themepark/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_themepark/screen_image",
+      "sha256": "583859b45d14df23342e63d7ff87ece489bfdf218604dfed6a1906d42b28ff61",
+      "size": 104367,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_themepark/screen_image/logo_unit_story-2.png",
+      "bundleName": "unit_story/main_themepark/screen_image",
+      "sha256": "ab763c6be0863bc8595002eaf232984a094f0529fb351be59ea916343c66221c",
+      "size": 98013,
+      "width": 590,
+      "height": 268
+    },
+    {
+      "path": "main_themepark/screen_image/banner_unit_story-2.png",
+      "bundleName": "unit_story/main_themepark/screen_image",
+      "sha256": "573252bfe90e6635bd95e38fa33ac00209cc7c6e2dba42ebef4cf35feb12c3ba",
+      "size": 104351,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_themepark_piapro/bgm/BGM_STORY_WONDERLANDS_VIRTUAL.wav",
+      "bundleName": "unit_story/main_themepark_piapro/bgm",
+      "sha256": "87fa63bd662894f6869153c625af0f9d3bb54963bbe7e388c2b5cafb45c42c33",
+      "size": 10736452,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "main_themepark_piapro/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_themepark_piapro/screen_image",
+      "sha256": "b1d4e5e70bf482c693eed56cc95244a40a316f95b7367324a0087f56d835b19b",
+      "size": 105915,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_themepark_piapro/screen_image/banner_unit_story-2.png",
+      "bundleName": "unit_story/main_themepark_piapro/screen_image",
+      "sha256": "a079de7e49ab429d27468e4c3372b41b6dda941e37a92ff1463df83d1b807061",
+      "size": 105888,
+      "width": 488,
+      "height": 208
+    },
+    {
+      "path": "main_themepark_piapro/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_themepark_piapro/screen_image",
+      "sha256": "11cda51c523664b23b0d422871a168b11a9cf16820e44b1d1af19a10a5273b5c",
+      "size": 57390,
+      "width": 500,
+      "height": 271
+    },
+    {
+      "path": "main_themepark_piapro/screen_image/logo_unit_story-2.png",
+      "bundleName": "unit_story/main_themepark_piapro/screen_image",
+      "sha256": "626f527ac1e955b6c820c28975c9ecacf48ba2501ddce375ec6b85b5263fec85",
+      "size": 59723,
+      "width": 600,
+      "height": 300
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/unit_story/main_idol/bgm",
+      "bundleName": "unit_story/main_idol/bgm",
+      "sha256": "9bd46859108c4f015ba19739d10ad5788d5f211f68213a8edcfa164d671a9aba",
+      "size": 1043177
+    },
+    {
+      "path": "bundles/unit_story/main_idol/screen_image",
+      "bundleName": "unit_story/main_idol/screen_image",
+      "sha256": "539146bd430944c58fd7ed0aa3604668788320d6633c506cf82739b599743813",
+      "size": 74265
+    },
+    {
+      "path": "bundles/unit_story/main_idol_piapro/bgm",
+      "bundleName": "unit_story/main_idol_piapro/bgm",
+      "sha256": "d2389322e52ff4bd213a62e309ceed6dad94929fde2884b07e828aed8c66a39e",
+      "size": 802676
+    },
+    {
+      "path": "bundles/unit_story/main_idol_piapro/screen_image",
+      "bundleName": "unit_story/main_idol_piapro/screen_image",
+      "sha256": "4e8a60710fdb48c216768e5e46ab8135d837dd63c168f4b1175f50551ccfcbe5",
+      "size": 80192
+    },
+    {
+      "path": "bundles/unit_story/main_lightsound/bgm",
+      "bundleName": "unit_story/main_lightsound/bgm",
+      "sha256": "d8110fdcac3fc85c997287a7110dbbb750081aacd740509495795f8475fe17ba",
+      "size": 1119095
+    },
+    {
+      "path": "bundles/unit_story/main_lightsound/screen_image",
+      "bundleName": "unit_story/main_lightsound/screen_image",
+      "sha256": "002c0f35e25d4fbf254b5fd6d8211a0a4d509789758a2d8923f1a69512f3bd48",
+      "size": 73594
+    },
+    {
+      "path": "bundles/unit_story/main_lightsound_piapro/bgm",
+      "bundleName": "unit_story/main_lightsound_piapro/bgm",
+      "sha256": "542b287398139f47a723d2514622d47d3df8903798671542ddccf2fd86397853",
+      "size": 1011963
+    },
+    {
+      "path": "bundles/unit_story/main_lightsound_piapro/screen_image",
+      "bundleName": "unit_story/main_lightsound_piapro/screen_image",
+      "sha256": "fd5176a698bbe37dec2d21c93c9b5913b665d35b778934a3f9b740a418b09e40",
+      "size": 80621
+    },
+    {
+      "path": "bundles/unit_story/main_schoolrefusal/bgm",
+      "bundleName": "unit_story/main_schoolrefusal/bgm",
+      "sha256": "7124857989cc8894a48f666d05aac6b85fd5f0854d1cce6d690a5afa31d90259",
+      "size": 877845
+    },
+    {
+      "path": "bundles/unit_story/main_schoolrefusal/screen_image",
+      "bundleName": "unit_story/main_schoolrefusal/screen_image",
+      "sha256": "f89235e3bb0d6ff514c68526299c0b8c2dc3f3d3465287b2885dd3726b97391d",
+      "size": 80618
+    },
+    {
+      "path": "bundles/unit_story/main_schoolrefusal_piapro/bgm",
+      "bundleName": "unit_story/main_schoolrefusal_piapro/bgm",
+      "sha256": "2c521935993de49ad44a731895130e26b5bcfaf3b950876b5fdc280b9d9a3a94",
+      "size": 2775899
+    },
+    {
+      "path": "bundles/unit_story/main_schoolrefusal_piapro/screen_image",
+      "bundleName": "unit_story/main_schoolrefusal_piapro/screen_image",
+      "sha256": "bd3b99fef6abca9fab3bc8d29c88ace5f44b138483500f1f88e5aa0be08d389e",
+      "size": 74291
+    },
+    {
+      "path": "bundles/unit_story/main_street/bgm",
+      "bundleName": "unit_story/main_street/bgm",
+      "sha256": "261db025ae3443a83d04c413e074768463d2128fae234a95d1ca967937f080d9",
+      "size": 1098804
+    },
+    {
+      "path": "bundles/unit_story/main_street/screen_image",
+      "bundleName": "unit_story/main_street/screen_image",
+      "sha256": "80d89a60a491e869270d875c985009a036cd3acd122a64617505185acfef1a3f",
+      "size": 80442
+    },
+    {
+      "path": "bundles/unit_story/main_street_piapro/bgm",
+      "bundleName": "unit_story/main_street_piapro/bgm",
+      "sha256": "4676584bc953200d3472a8dada5164d3636af4c6b83d4cf5436db2091822c2aa",
+      "size": 959203
+    },
+    {
+      "path": "bundles/unit_story/main_street_piapro/screen_image",
+      "bundleName": "unit_story/main_street_piapro/screen_image",
+      "sha256": "9c864e981022a6a3ee346070ed987cd1648676f024c571378e5f5e6db6ee856c",
+      "size": 81398
+    },
+    {
+      "path": "bundles/unit_story/main_themepark/bgm",
+      "bundleName": "unit_story/main_themepark/bgm",
+      "sha256": "c45f5999f1b2c6105b7cfb993806618659f1327d2172b53d60f61a018314cae8",
+      "size": 1154889
+    },
+    {
+      "path": "bundles/unit_story/main_themepark/screen_image",
+      "bundleName": "unit_story/main_themepark/screen_image",
+      "sha256": "c7af9a9b1c193de0912aff20786f34db0ff16fea34a2aa57b08cbcab23a19f7f",
+      "size": 95157
+    },
+    {
+      "path": "bundles/unit_story/main_themepark_piapro/bgm",
+      "bundleName": "unit_story/main_themepark_piapro/bgm",
+      "sha256": "fb9909c3404558ff59110c3046282133280195b9a00d16f771e718913190e766",
+      "size": 899703
+    },
+    {
+      "path": "bundles/unit_story/main_themepark_piapro/screen_image",
+      "bundleName": "unit_story/main_themepark_piapro/screen_image",
+      "sha256": "f27104f8291eb56cb451762ec4996291ba29d836167116125025cb5c09357885",
+      "size": 83130
+    }
+  ],
+  "bundleBytes": 12546962
+}
