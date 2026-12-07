@@ -3,7 +3,7 @@
   "name": "untitled-unit-story",
   "kind": "unit_story",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T10:24:35.719494+00:00",
+  "updatedAt": "2026-12-08T03:55:35.567561+09:00",
   "bundleCount": 20,
   "fileCount": 50,
   "totalBytes": 143768483,
@@ -65,20 +65,22 @@
       "height": 300
     },
     {
-      "path": "main_idol_piapro/screen_image/banner_unit_story.png",
+      "path": "main_idol_piapro/screen_image/banner_unit_story-2.png",
       "bundleName": "unit_story/main_idol_piapro/screen_image",
       "sha256": "02726f42d7f5acbbb32792e46c950eccc5a690c0c6e9504d5b060b1d9c127676",
       "size": 96538,
       "width": 488,
-      "height": 208
+      "height": 208,
+      "sourceName": "banner_unit_story"
     },
     {
-      "path": "main_idol_piapro/screen_image/banner_unit_story-2.png",
+      "path": "main_idol_piapro/screen_image/banner_unit_story.png",
       "bundleName": "unit_story/main_idol_piapro/screen_image",
       "sha256": "e2cf8e46218222b31ef5a15f511a05d41726028901b85309d5838846d95e1b97",
       "size": 96520,
       "width": 488,
-      "height": 208
+      "height": 208,
+      "sourceName": "banner_unit_story-2"
     },
     {
       "path": "main_idol_piapro/screen_image/logo_unit_story-2.png",
@@ -97,36 +99,40 @@
       "height": null
     },
     {
-      "path": "main_lightsound/screen_image/banner_unit_story.png",
+      "path": "main_lightsound/screen_image/banner_unit_story-2.png",
       "bundleName": "unit_story/main_lightsound/screen_image",
       "sha256": "1c57823b8e00dc5540c33367c6fe6b309b4a34d333cbd6b9b8ea34a8d2d8036a",
       "size": 85228,
       "width": 488,
-      "height": 208
-    },
-    {
-      "path": "main_lightsound/screen_image/logo_unit_story.png",
-      "bundleName": "unit_story/main_lightsound/screen_image",
-      "sha256": "5ab50a58a0cec2403d96f4424a8dba3a18dbb3edf674e1a06ed3133b45257c5d",
-      "size": 59532,
-      "width": 517,
-      "height": 279
-    },
-    {
-      "path": "main_lightsound/screen_image/banner_unit_story-2.png",
-      "bundleName": "unit_story/main_lightsound/screen_image",
-      "sha256": "d5c4968cdf424fc9048c5829f0736ec79491121ecead00c3b327d2b0b8fb51d9",
-      "size": 85207,
-      "width": 488,
-      "height": 208
+      "height": 208,
+      "sourceName": "banner_unit_story"
     },
     {
       "path": "main_lightsound/screen_image/logo_unit_story-2.png",
       "bundleName": "unit_story/main_lightsound/screen_image",
+      "sha256": "5ab50a58a0cec2403d96f4424a8dba3a18dbb3edf674e1a06ed3133b45257c5d",
+      "size": 59532,
+      "width": 517,
+      "height": 279,
+      "sourceName": "logo_unit_story"
+    },
+    {
+      "path": "main_lightsound/screen_image/banner_unit_story.png",
+      "bundleName": "unit_story/main_lightsound/screen_image",
+      "sha256": "d5c4968cdf424fc9048c5829f0736ec79491121ecead00c3b327d2b0b8fb51d9",
+      "size": 85207,
+      "width": 488,
+      "height": 208,
+      "sourceName": "banner_unit_story-2"
+    },
+    {
+      "path": "main_lightsound/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_lightsound/screen_image",
       "sha256": "1bbacc514f102f9aa718c343caab9bb55d0c811d0e9b586c60ee8d8e2635371c",
       "size": 60840,
       "width": 600,
-      "height": 300
+      "height": 300,
+      "sourceName": "logo_unit_story-2"
     },
     {
       "path": "main_lightsound_piapro/bgm/BGM_STORY_LEONEED_VIRTUAL.wav",
@@ -145,20 +151,22 @@
       "height": 300
     },
     {
-      "path": "main_lightsound_piapro/screen_image/banner_unit_story.png",
+      "path": "main_lightsound_piapro/screen_image/banner_unit_story-2.png",
       "bundleName": "unit_story/main_lightsound_piapro/screen_image",
       "sha256": "4b2f304a7e313208b441647ef248ee22bb0f7311fb2649b0193b1be405797b80",
       "size": 94503,
       "width": 488,
-      "height": 208
+      "height": 208,
+      "sourceName": "banner_unit_story"
     },
     {
-      "path": "main_lightsound_piapro/screen_image/banner_unit_story-2.png",
+      "path": "main_lightsound_piapro/screen_image/banner_unit_story.png",
       "bundleName": "unit_story/main_lightsound_piapro/screen_image",
       "sha256": "af52ab1430832e4ea2dd5d8ec386a148ac8f2b29a8425f1c883b16530616da4e",
       "size": 94478,
       "width": 488,
-      "height": 208
+      "height": 208,
+      "sourceName": "banner_unit_story-2"
     },
     {
       "path": "main_lightsound_piapro/screen_image/logo_unit_story-2.png",
@@ -185,12 +193,13 @@
       "height": 300
     },
     {
-      "path": "main_schoolrefusal/screen_image/banner_unit_story.png",
+      "path": "main_schoolrefusal/screen_image/banner_unit_story-2.png",
       "bundleName": "unit_story/main_schoolrefusal/screen_image",
       "sha256": "218edbe81e4be2f480c4e6f8de22c72bdf1f56cc03f7b5374271ead56ccaf936",
       "size": 81836,
       "width": 488,
-      "height": 208
+      "height": 208,
+      "sourceName": "banner_unit_story"
     },
     {
       "path": "main_schoolrefusal/screen_image/logo_unit_story-2.png",
@@ -201,12 +210,13 @@
       "height": 280
     },
     {
-      "path": "main_schoolrefusal/screen_image/banner_unit_story-2.png",
+      "path": "main_schoolrefusal/screen_image/banner_unit_story.png",
       "bundleName": "unit_story/main_schoolrefusal/screen_image",
       "sha256": "509f659d9a11ee4c79237c463fb4f795ed4a110460df7f15c233b84be4bcddc5",
       "size": 81797,
       "width": 488,
-      "height": 208
+      "height": 208,
+      "sourceName": "banner_unit_story-2"
     },
     {
       "path": "main_schoolrefusal_piapro/bgm/BGM_STORY_NIGHTCODE_VIRTUAL.wav",
@@ -257,20 +267,22 @@
       "height": null
     },
     {
-      "path": "main_street/screen_image/logo_unit_story.png",
+      "path": "main_street/screen_image/logo_unit_story-2.png",
       "bundleName": "unit_story/main_street/screen_image",
       "sha256": "01d977a989d3a22db5af3574a10a75b8a1916cd44da7b8414a22f8cdbddcdab6",
       "size": 66056,
       "width": 506,
-      "height": 285
+      "height": 285,
+      "sourceName": "logo_unit_story"
     },
     {
-      "path": "main_street/screen_image/logo_unit_story-2.png",
+      "path": "main_street/screen_image/logo_unit_story.png",
       "bundleName": "unit_story/main_street/screen_image",
       "sha256": "bc8fda71271f734b89e5169ee51cf98b73057ceee20ec82e7d2ee882f1b4378a",
       "size": 67331,
       "width": 600,
-      "height": 300
+      "height": 300,
+      "sourceName": "logo_unit_story-2"
     },
     {
       "path": "main_street/screen_image/banner_unit_story.png",
@@ -305,12 +317,13 @@
       "height": 208
     },
     {
-      "path": "main_street_piapro/screen_image/logo_unit_story.png",
+      "path": "main_street_piapro/screen_image/logo_unit_story-2.png",
       "bundleName": "unit_story/main_street_piapro/screen_image",
       "sha256": "5ec051d0e25cb58af0a3fa60f07d0a623fdcdac3400bb4cc86888212abab0c19",
       "size": 56072,
       "width": 500,
-      "height": 271
+      "height": 271,
+      "sourceName": "logo_unit_story"
     },
     {
       "path": "main_street_piapro/screen_image/banner_unit_story-2.png",
@@ -321,12 +334,13 @@
       "height": 208
     },
     {
-      "path": "main_street_piapro/screen_image/logo_unit_story-2.png",
+      "path": "main_street_piapro/screen_image/logo_unit_story.png",
       "bundleName": "unit_story/main_street_piapro/screen_image",
       "sha256": "33d293f09504497d5c3b03c7887e8150648e9fc5d77a577bb5ee5358530eb3cb",
       "size": 58411,
       "width": 600,
-      "height": 300
+      "height": 300,
+      "sourceName": "logo_unit_story-2"
     },
     {
       "path": "main_themepark/bgm/BGM_STORY_WONDERLANDS.wav",
@@ -345,12 +359,13 @@
       "height": 300
     },
     {
-      "path": "main_themepark/screen_image/banner_unit_story.png",
+      "path": "main_themepark/screen_image/banner_unit_story-2.png",
       "bundleName": "unit_story/main_themepark/screen_image",
       "sha256": "583859b45d14df23342e63d7ff87ece489bfdf218604dfed6a1906d42b28ff61",
       "size": 104367,
       "width": 488,
-      "height": 208
+      "height": 208,
+      "sourceName": "banner_unit_story"
     },
     {
       "path": "main_themepark/screen_image/logo_unit_story-2.png",
@@ -361,12 +376,13 @@
       "height": 268
     },
     {
-      "path": "main_themepark/screen_image/banner_unit_story-2.png",
+      "path": "main_themepark/screen_image/banner_unit_story.png",
       "bundleName": "unit_story/main_themepark/screen_image",
       "sha256": "573252bfe90e6635bd95e38fa33ac00209cc7c6e2dba42ebef4cf35feb12c3ba",
       "size": 104351,
       "width": 488,
-      "height": 208
+      "height": 208,
+      "sourceName": "banner_unit_story-2"
     },
     {
       "path": "main_themepark_piapro/bgm/BGM_STORY_WONDERLANDS_VIRTUAL.wav",
@@ -377,36 +393,40 @@
       "height": null
     },
     {
-      "path": "main_themepark_piapro/screen_image/banner_unit_story.png",
+      "path": "main_themepark_piapro/screen_image/banner_unit_story-2.png",
       "bundleName": "unit_story/main_themepark_piapro/screen_image",
       "sha256": "b1d4e5e70bf482c693eed56cc95244a40a316f95b7367324a0087f56d835b19b",
       "size": 105915,
       "width": 488,
-      "height": 208
+      "height": 208,
+      "sourceName": "banner_unit_story"
     },
     {
-      "path": "main_themepark_piapro/screen_image/banner_unit_story-2.png",
+      "path": "main_themepark_piapro/screen_image/banner_unit_story.png",
       "bundleName": "unit_story/main_themepark_piapro/screen_image",
       "sha256": "a079de7e49ab429d27468e4c3372b41b6dda941e37a92ff1463df83d1b807061",
       "size": 105888,
       "width": 488,
-      "height": 208
-    },
-    {
-      "path": "main_themepark_piapro/screen_image/logo_unit_story.png",
-      "bundleName": "unit_story/main_themepark_piapro/screen_image",
-      "sha256": "11cda51c523664b23b0d422871a168b11a9cf16820e44b1d1af19a10a5273b5c",
-      "size": 57390,
-      "width": 500,
-      "height": 271
+      "height": 208,
+      "sourceName": "banner_unit_story-2"
     },
     {
       "path": "main_themepark_piapro/screen_image/logo_unit_story-2.png",
       "bundleName": "unit_story/main_themepark_piapro/screen_image",
+      "sha256": "11cda51c523664b23b0d422871a168b11a9cf16820e44b1d1af19a10a5273b5c",
+      "size": 57390,
+      "width": 500,
+      "height": 271,
+      "sourceName": "logo_unit_story"
+    },
+    {
+      "path": "main_themepark_piapro/screen_image/logo_unit_story.png",
+      "bundleName": "unit_story/main_themepark_piapro/screen_image",
       "sha256": "626f527ac1e955b6c820c28975c9ecacf48ba2501ddce375ec6b85b5263fec85",
       "size": 59723,
       "width": 600,
-      "height": 300
+      "height": 300,
+      "sourceName": "logo_unit_story-2"
     }
   ],
   "bundles": [
